@@ -1,0 +1,23 @@
+TAHFIZKU — PAKET WEBSITE GITHUB (SUDAH DIKONFIGURASI)
+
+Username GitHub: septianbinsaif
+Nama repository: TAHFIZKU
+URL GitHub Pages yang disiapkan: https://septianbinsaif.github.io/TAHFIZKU/
+URL website aplikasi (Apps Script): https://script.google.com/macros/s/AKfycbyrcfNXaTqWYxRc5HM5VGtaI_7TIoLdvGUieNuL_ZNUecUjzM6K-uKvLXsToKg5654N/exec
+
+Langkah:
+1. Buat repository publik dengan nama: TAHFIZKU
+2. Upload semua file di paket ini langsung ke root repository.
+3. Buka Settings > Pages.
+4. Pilih Deploy from a branch, branch main, folder /(root), lalu Save.
+5. Tunggu GitHub Pages selesai menerbitkan situs.
+6. Uji https://septianbinsaif.github.io/TAHFIZKU/
+7. Uji tombol Buka Website dan Download APK.
+8. Bagikan URL GitHub Pages ke WhatsApp untuk pratinjau sosial.
+
+Seluruh file sudah berada di root, tanpa folder assets/downloads.
+
+URL FINAL
+Repository: https://github.com/septianbinsaif/TAHFIZKU/
+GitHub Pages: https://septianbinsaif.github.io/TAHFIZKU/
+Website aplikasi: https://script.google.com/macros/s/AKfycbyrcfNXaTqWYxRc5HM5VGtaI_7TIoLdvGUieNuL_ZNUecUjzM6K-uKvLXsToKg5654N/exec

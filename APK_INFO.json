@@ -1,0 +1,11 @@
+{
+  "app_name": "TAHFIZKU \u2014 SMP IT AD DURRAH",
+  "package_id": "id.addurrah.tahfizku",
+  "version_name": "1.0",
+  "version_code": 1,
+  "minimum_android_sdk": 24,
+  "target_sdk": 36,
+  "apk_filename": "TAHFIZKU-SMPIT-AD-DURRAH.apk",
+  "apk_bytes": 16745839,
+  "apk_sha256": "bd6f64a317f438bec5c2c75ef655c9b7caf4529ccda2951ba4e9ab41bac9e4eb"
+}
