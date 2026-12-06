@@ -1,23 +1,22 @@
-TAHFIZKU — PAKET WEBSITE GITHUB (SUDAH DIKONFIGURASI)
+PAKET GITHUB PAGES TAHFIZKU — UPDATE 0.22.0
 
-Username GitHub: septianbinsaif
-Nama repository: TAHFIZKU
-URL GitHub Pages yang disiapkan: https://septianbinsaif.github.io/TAHFIZKU/
-URL website aplikasi (Apps Script): https://script.google.com/macros/s/AKfycbyrcfNXaTqWYxRc5HM5VGtaI_7TIoLdvGUieNuL_ZNUecUjzM6K-uKvLXsToKg5654N/exec
+Isi seluruh berkas folder ini diunggah ke ROOT repository:
+https://github.com/septianbinsaif/TAHFIZKU/
 
-Langkah:
-1. Buat repository publik dengan nama: TAHFIZKU
-2. Upload semua file di paket ini langsung ke root repository.
-3. Buka Settings > Pages.
-4. Pilih Deploy from a branch, branch main, folder /(root), lalu Save.
-5. Tunggu GitHub Pages selesai menerbitkan situs.
-6. Uji https://septianbinsaif.github.io/TAHFIZKU/
-7. Uji tombol Buka Website dan Download APK.
-8. Bagikan URL GitHub Pages ke WhatsApp untuk pratinjau sosial.
+GitHub Pages:
+https://septianbinsaif.github.io/TAHFIZKU/
 
-Seluruh file sudah berada di root, tanpa folder assets/downloads.
+Fokus pembaruan:
+- Pengenalan fitur TAHFIZKU yang lebih lengkap.
+- Penjelasan alur kerja dan role pengguna.
+- Petunjuk akun Demo Viewer, dua pilihan tombol, dan batasan akses.
+- Tombol akses aplikasi dan unduh APK.
+- Tampilan responsif desktop dan ponsel.
 
-URL FINAL
-Repository: https://github.com/septianbinsaif/TAHFIZKU/
-GitHub Pages: https://septianbinsaif.github.io/TAHFIZKU/
-Website aplikasi: https://script.google.com/macros/s/AKfycbyrcfNXaTqWYxRc5HM5VGtaI_7TIoLdvGUieNuL_ZNUecUjzM6K-uKvLXsToKg5654N/exec
+Akun Demo yang dicantumkan secara publik:
+Username: Demo
+Password: Demo123
+
+Perhatian: akun demo harus benar-benar Viewer Only dan menggunakan data simulasi. Jangan memasukkan data siswa atau informasi pribadi.
+
+Langkah publikasi lengkap terdapat di GITHUB_PAGES_SETUP.md.

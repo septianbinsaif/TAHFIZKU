@@ -1,0 +1,13 @@
+TAHFIZKU GITHUB PAGES — CHANGELOG 0.22.0
+Tanggal: 6 Desember 2026
+
+1. Menyelaraskan seluruh metadata dan URL situs ke:
+   https://septianbinsaif.github.io/TAHFIZKU/
+   Repository: https://github.com/septianbinsaif/TAHFIZKU/
+2. Memperbarui desain landing page untuk desktop dan Android/ponsel.
+3. Menambahkan penjelasan Buka Kelas, Identitas Kegiatan, Laporan Harian Tahfiz, Progress, Adab Al-Qur'an & Guru, Monitoring, Portal Orang Tua, ekspor PDF tanpa PIN, Rapor, QR validasi, dan Tanya AI.
+4. Menambahkan bagian khusus Demo Viewer yang memuat username/password, cara login, dua pilihan saat tombol ditekan, dan batasan Viewer Only.
+5. Menambahkan tombol salin kredensial demo.
+6. Memperbarui FAQ, README, dan panduan publikasi.
+7. Mempertahankan APK yang disediakan tanpa modifikasi.
+8. Menambahkan catatan agar data siswa, API key, token, dan backend tidak dipublikasikan.

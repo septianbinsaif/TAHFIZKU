@@ -4,15 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TAHFIZKU — Sistem Manajemen Program Tahfizul Qur'an | SMP IT AD DURRAH</title>
-  <meta name="description" content="TAHFIZKU adalah aplikasi sistem manajemen Program Tahfizul Qur'an SMP IT AD DURRAH untuk pengelolaan setoran, monitoring hafalan, evaluasi, dan rapor digital.">
-  <meta name="theme-color" content="#104b3b">
-
-  <!-- Ganti septianbinsaif setelah repository dan GitHub Pages dibuat. -->
+  <meta name="description" content="Kenali TAHFIZKU, sistem manajemen Program Tahfizul Qur'an SMP IT AD DURRAH. Jelajahi fitur setoran, monitoring, adab, laporan harian, rapor digital, Portal Orang Tua, dan akun demo viewer.">
+  <meta name="theme-color" content="#103f36">
   <link rel="canonical" href="https://septianbinsaif.github.io/TAHFIZKU/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAHFIZKU — SMP IT AD DURRAH">
   <meta property="og:title" content="TAHFIZKU — Sistem Manajemen Program Tahfizul Qur'an">
-  <meta property="og:description" content="Aplikasi manajemen Tahfizul Qur'an SMP IT AD DURRAH. Kelola setoran harian, pantau capaian hafalan, lakukan evaluasi, dan terbitkan rapor digital. Tersedia akses website dan APK Android.">
+  <meta property="og:description" content="Satu sistem untuk pencatatan tahfiz, monitoring perkembangan, penilaian adab, rapor digital, dan laporan orang tua. Tersedia akun demo viewer.">
   <meta property="og:url" content="https://septianbinsaif.github.io/TAHFIZKU/">
   <meta property="og:image" content="https://septianbinsaif.github.io/TAHFIZKU/og-preview.png">
   <meta property="og:image:secure_url" content="https://septianbinsaif.github.io/TAHFIZKU/og-preview.png">
@@ -21,9 +19,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TAHFIZKU — SMP IT AD DURRAH">
-  <meta name="twitter:description" content="Sistem Manajemen Program Tahfizul Qur'an — akses website dan unduh APK Android.">
+  <meta name="twitter:description" content="Sistem Manajemen Program Tahfizul Qur'an — kenali fitur dan jelajahi akun demo viewer.">
   <meta name="twitter:image" content="https://septianbinsaif.github.io/TAHFIZKU/og-preview.png">
-
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,90 +32,217 @@
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
   <header class="topbar">
-    <a class="brand" href="./">
+    <a class="brand" href="#beranda" aria-label="TAHFIZKU beranda">
       <img src="app-icon.png" alt="Logo TAHFIZKU">
       <span><b>TAHFIZKU</b><small>SMP IT AD DURRAH</small></span>
     </a>
-    <span class="version">ANDROID APK · v1.0</span>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#fitur">Fitur</a>
+      <a href="#alur">Alur Sistem</a>
+      <a href="#demo">Akun Demo</a>
+      <a href="#unduh">Unduh</a>
+    </nav>
+    <a class="nav-cta" id="navDemo" href="#demo">Jelajahi Demo <span>↗</span></a>
   </header>
 
-  <main>
+  <main id="beranda">
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow"><i></i> SISTEM INFORMASI MANAJEMEN TAHFIZ</span>
+        <span class="eyebrow"><i></i> SISTEM MANAJEMEN PROGRAM TAHFIZUL QUR'AN</span>
         <h1>Mengelola Hafalan,<br><em>Menjaga Amanah.</em></h1>
-        <p class="lead">TAHFIZKU membantu SMP IT AD DURRAH mengelola Program Tahfizul Qur'an secara terstruktur, terukur, dan terintegrasi—mulai dari pencatatan setoran hingga evaluasi dan rapor digital.</p>
-        <div class="actions">
-          <a id="openWebsite" class="btn btn-primary" href="#" rel="noopener">
-            <span class="btn-symbol">↗</span> Buka Website
-          </a>
-          <a id="downloadApk" class="btn btn-secondary" href="TAHFIZKU-SMPIT-AD-DURRAH.apk" download>
-            <span class="btn-symbol">↓</span> Download APK
-          </a>
+        <p class="lead">TAHFIZKU merupakan sistem manajemen Program Tahfizul Qur'an SMP IT AD DURRAH. Sistem ini menghubungkan aktivitas harian, pembinaan hafalan, evaluasi, monitoring, dan pelaporan dalam satu alur kerja.</p>
+        <div class="hero-badges">
+          <span>● Berbasis Web</span><span>● Mendukung Android</span><span>● Multi-role</span>
         </div>
-        <p id="websiteNotice" class="notice" hidden>Alamat website belum diatur. Pengelola perlu mengisi WEB_APP_URL pada file config.js.</p>
-        <div class="trust-line"><span>●</span> SMP ISLAM TERPADU AD DURRAH <b>·</b> Dikembangkan oleh Septian Syahputra, A.Md.Kom.</div>
+        <div class="actions">
+          <a id="openWebsite" class="btn btn-primary" href="#"><span class="btn-symbol">↗</span> Buka Aplikasi</a>
+          <a class="btn btn-secondary" href="#demo"><span class="btn-symbol">◎</span> Coba Akun Demo</a>
+        </div>
+        <p id="websiteNotice" class="notice" hidden>Alamat aplikasi belum tersedia. Periksa WEB_APP_URL pada config.js.</p>
+        <p class="trust-line">SMP ISLAM TERPADU AD DURRAH <b>·</b> Dikembangkan oleh Septian Syahputra, A.Md.Kom.</p>
       </div>
-      <div class="hero-art">
+      <div class="hero-art" aria-label="Identitas aplikasi TAHFIZKU">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
         <div class="app-tile"><img src="app-icon.png" alt="Ikon aplikasi TAHFIZKU"></div>
-        <div class="floating-card card-top"><span class="mini-icon">✓</span><span><b>Monitoring Terpadu</b><small>Pantau perkembangan hafalan</small></span></div>
-        <div class="floating-card card-bottom"><span class="mini-icon gold">▤</span><span><b>Rapor Digital</b><small>Pratinjau, cetak & validasi QR</small></span></div>
+        <div class="floating-card card-top"><span class="mini-icon">✓</span><span><b>Monitoring Terpadu</b><small>Per divisi, kelas, dan siswa</small></span></div>
+        <div class="floating-card card-bottom"><span class="mini-icon gold">▤</span><span><b>Rapor & Portal Orang Tua</b><small>Pelaporan perkembangan digital</small></span></div>
       </div>
+      <div class="hero-foot"><span>WEB APP UPDATE 0.21.1</span><span>·</span><span>ANDROID APK 1.0</span></div>
     </section>
 
-    <section class="section">
+    <section class="section" id="fitur">
       <div class="section-heading">
-        <span class="eyebrow dark">FITUR UTAMA</span>
-        <h2>Satu sistem untuk seluruh alur program tahfiz.</h2>
-        <p>Fitur disusun untuk mendukung pembinaan, pemantauan, evaluasi, dan administrasi tahfiz di lingkungan sekolah.</p>
+        <span class="eyebrow dark">EKOSISTEM FITUR</span>
+        <h2>Seluruh proses program tahfiz dalam satu sistem.</h2>
+        <p>Fitur mendukung pekerjaan pengelola, guru pembina, pendamping, pimpinan sekolah, hingga orang tua—dengan hak akses sesuai tanggung jawab masing-masing.</p>
       </div>
       <div class="feature-grid">
-        <article class="feature"><div class="feature-icon">▤</div><h3>Setoran Harian</h3><p>Pencatatan hafalan tambahan dan muroja'ah beserta kualitas kelancaran setoran.</p></article>
-        <article class="feature"><div class="feature-icon">▥</div><h3>Monitoring Tahfiz</h3><p>Pemantauan partisipasi, keberhasilan, dan perkembangan capaian hafalan siswa.</p></article>
-        <article class="feature"><div class="feature-icon">◫</div><h3>Riwayat Hafalan</h3><p>Pencatatan riwayat dan saldo awal hafalan sebagai dasar pemantauan target.</p></article>
-        <article class="feature"><div class="feature-icon">▦</div><h3>Rapor Digital</h3><p>Pengelolaan nilai, evaluasi teori, pratinjau, dan cetak rapor Tahfiz maupun Iqro'.</p></article>
-        <article class="feature"><div class="feature-icon">⌗</div><h3>QR Validasi</h3><p>QR khusus pada rapor untuk membuka halaman validasi dokumen dan ringkasan hafalan.</p></article>
-        <article class="feature"><div class="feature-icon">♧</div><h3>Manajemen Pengguna</h3><p>Pengaturan peran dan hak akses Super Admin, Koordinator, Kepala Sekolah, Pembina, dan Pendamping.</p></article>
-        <article class="feature"><div class="feature-icon">▧</div><h3>Data Terintegrasi</h3><p>Pengelolaan data siswa, kelas, guru, penugasan, mutasi, dan pelaporan program.</p></article>
-        <article class="feature"><div class="feature-icon">✦</div><h3>Tanya AI</h3><p>Asisten panduan penggunaan aplikasi untuk membantu pengguna memahami menu dan prosedur TAHFIZKU.</p></article>
+        <article class="feature"><div class="feature-icon">▦</div><h3>Manajemen Pengguna & Kelas</h3><p>Pengaturan pengguna, siswa, kelas, penugasan, mutasi, dan pembagian siswa binaan berdasarkan peran serta wilayah pengelolaan.</p></article>
+        <article class="feature"><div class="feature-icon">◷</div><h3>Buka Kelas</h3><p>Pencatatan pembukaan kegiatan harian, petugas, waktu, serta alasan ketika kelas tidak dapat melaksanakan kegiatan.</p></article>
+        <article class="feature"><div class="feature-icon">▤</div><h3>Identitas Kegiatan & Setoran</h3><p>Pencatatan hafalan Tambahan dan Muroja'ah, rentang surah/ayat, kualitas L, SL, CL, KL, dan keterangan tidak setoran.</p></article>
+        <article class="feature"><div class="feature-icon">✓</div><h3>Laporan Harian Tahfiz</h3><p>Format laporan harian tersusun otomatis setelah catatan siswa lengkap serta validasi Pembina dan Pendamping yang diwajibkan selesai.</p></article>
+        <article class="feature"><div class="feature-icon">◫</div><h3>Monitoring & Progress</h3><p>Pemantauan kelengkapan pencatatan, validasi, dan capaian tahfiz. Tampilan dibedakan menurut kewenangan guru, Koordinator, dan Kepala Sekolah.</p></article>
+        <article class="feature"><div class="feature-icon">✦</div><h3>Adab Al-Qur'an & Guru</h3><p>Penilaian enam indikator adab dengan skala 1–4. Input dapat dilakukan per siswa, lalu disimpan sekaligus; hasil dimonitor per divisi, kelas, dan siswa.</p></article>
+        <article class="feature"><div class="feature-icon">▧</div><h3>Portal Laporan Orang Tua</h3><p>Link dan QR unik per siswa dengan PIN enam digit yang dibagikan terpisah. Orang tua dapat melihat perkembangan dan riwayat anak sesuai akses.</p></article>
+        <article class="feature"><div class="feature-icon">▣</div><h3>Ekspor PDF & QR</h3><p>Daftar akses Portal Orang Tua dapat dicetak ke PDF berisi nama siswa, kelas, link, dan QR. PIN tidak dicantumkan di PDF.</p></article>
+        <article class="feature"><div class="feature-icon">▥</div><h3>Rapor Tahfiz & Iqro'</h3><p>Pengelolaan evaluasi, nilai, keputusan pembinaan, pratinjau rapor, serta cetak dokumen sesuai jenis program.</p></article>
+        <article class="feature"><div class="feature-icon">⌗</div><h3>QR Validasi Rapor</h3><p>QR validasi membantu memeriksa keaslian dokumen rapor dan menampilkan informasi validasi yang disediakan sistem.</p></article>
+        <article class="feature"><div class="feature-icon">◉</div><h3>Tanya AI</h3><p>Asisten panduan untuk memahami menu, fungsi, alur penggunaan, dan prosedur di dalam TAHFIZKU.</p></article>
+        <article class="feature"><div class="feature-icon">▱</div><h3>Mode Viewer Demo</h3><p>Akun demonstrasi untuk menjelajahi struktur menu dan pratinjau fitur menggunakan data simulasi tanpa kewenangan mengubah data.</p></article>
       </div>
     </section>
 
-    <section class="purpose">
-      <div class="purpose-mark">بِسْمِ اللَّهِ</div>
-      <div><span class="eyebrow">TUJUAN PENGEMBANGAN</span><h2>Mendukung layanan Tahfiz yang lebih tertib dan terukur.</h2><p>TAHFIZKU dikembangkan untuk membantu sekolah mengintegrasikan pencatatan aktivitas tahfiz, pemantauan target hafalan, evaluasi berkala, serta pelaporan perkembangan peserta didik dalam satu sistem.</p></div>
+    <section class="workflow-section" id="alur">
+      <div class="section-heading">
+        <span class="eyebrow dark">ALUR PENGELOLAAN</span>
+        <h2>Alur kerja yang saling terhubung.</h2>
+        <p>Setiap bagian memiliki tahapan dan kewenangan. Data yang dicatat menjadi dasar monitoring dan pelaporan.</p>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow"><span>01</span><h3>Atur data & penugasan</h3><p>Kelola data kelas, siswa, guru, pembagian binaan, dan hak akses pengguna.</p></article>
+        <article class="workflow"><span>02</span><h3>Buka kegiatan</h3><p>Petugas membuka kelas sesuai jadwal atau mencatat alasan ketika kegiatan tidak terlaksana.</p></article>
+        <article class="workflow"><span>03</span><h3>Catat & validasi</h3><p>Pembina dan Pendamping menginput kegiatan sesuai pembagian tugas, lalu memeriksa serta memvalidasi catatan.</p></article>
+        <article class="workflow"><span>04</span><h3>Monitor & evaluasi</h3><p>Koordinator dan Kepala Sekolah memantau rekap; guru melihat progres sesuai tanggung jawabnya.</p></article>
+        <article class="workflow"><span>05</span><h3>Bagikan laporan</h3><p>Portal Orang Tua menyediakan akses laporan per siswa dengan link/QR dan PIN terpisah.</p></article>
+      </div>
     </section>
 
-    <section class="download-strip">
-      <div><span class="eyebrow">APLIKASI ANDROID</span><h2>Gunakan TAHFIZKU dari perangkat Android.</h2><p>File APK versi 1.0 · Paket aplikasi <code>id.addurrah.tahfizku</code> · Minimum Android 7.0 (API 24).</p></div>
-      <a class="btn btn-gold" href="TAHFIZKU-SMPIT-AD-DURRAH.apk" download>↓ Unduh APK <span>16 MB</span></a>
+    <section class="adab-section">
+      <div class="adab-copy">
+        <span class="eyebrow">PENGUATAN KARAKTER QUR'ANI</span>
+        <h2>Adab dibina, bukan sekadar dicatat.</h2>
+        <p>Modul Adab Al-Qur'an & Guru mencatat pengamatan harian melalui enam indikator, dengan skala penilaian 1–4. Monitoring membedakan persentase kelengkapan input dari rata-rata skor penilaian.</p>
+      </div>
+      <div class="adab-list">
+        <div><b>01</b><span>Menjaga kesucian dan kesiapan berinteraksi dengan mushaf</span></div>
+        <div><b>02</b><span>Memuliakan dan menjaga mushaf</span></div>
+        <div><b>03</b><span>Adab membaca dan menghafal Al-Qur'an</span></div>
+        <div><b>04</b><span>Sikap hormat dan tutur kata santun kepada guru</span></div>
+        <div><b>05</b><span>Mendengarkan arahan dan menerima koreksi</span></div>
+        <div><b>06</b><span>Disiplin, kesungguhan, dan tanggung jawab</span></div>
+        <p class="scale-note">Skala: 1 Perlu Bimbingan · 2 Mulai Berkembang · 3 Berkembang Baik · 4 Konsisten/Teladan</p>
+      </div>
+    </section>
+
+    <section class="parent-section">
+      <div class="parent-card">
+        <div class="parent-copy">
+          <span class="eyebrow dark">KETERLIBATAN ORANG TUA</span>
+          <h2>Laporan perkembangan dapat diakses dari rumah.</h2>
+          <p>Setiap siswa dapat memiliki akses Portal Orang Tua melalui link atau QR khusus. PIN enam digit dibagikan terpisah untuk menjaga akses. Akses dapat diterbitkan ulang atau dicabut oleh petugas yang berwenang.</p>
+          <ul>
+            <li>Link dan QR diterbitkan per siswa.</li>
+            <li>PIN tidak dicetak dalam PDF daftar akses.</li>
+            <li>Riwayat dan ringkasan ditampilkan sesuai ruang lingkup portal.</li>
+          </ul>
+        </div>
+        <div class="parent-visual"><div class="phone-frame"><div class="phone-top"></div><div class="phone-brand">TAHFIZKU</div><div class="phone-label">LAPORAN PERKEMBANGAN</div><div class="phone-line wide"></div><div class="phone-stat"><b>Progres Hafalan</b><span>Ringkasan siswa</span></div><div class="phone-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="phone-line"></div><div class="phone-line short"></div><div class="phone-foot">Portal Orang Tua</div></div></div>
+      </div>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="demo-heading">
+        <span class="eyebrow">AKSES KHUSUS CALON MITRA</span>
+        <h2>Jelajahi TAHFIZKU melalui akun Demo Viewer.</h2>
+        <p>Calon mitra sekolah dapat mengenali struktur menu, melihat pratinjau fitur, dan memahami alur kerja sistem tanpa mengubah data operasional.</p>
+      </div>
+      <div class="demo-layout">
+        <div class="demo-access-card">
+          <div class="demo-lock">◎</div>
+          <span class="demo-label">AKUN DEMONSTRASI</span>
+          <h3>Demo Viewer</h3>
+          <p class="demo-subtitle">Hak akses hanya untuk melihat dan menjelajahi fitur.</p>
+          <div class="credential-row"><div><small>USERNAME</small><strong id="demoUsername">Demo</strong></div><button type="button" class="copy-btn" data-copy="Demo">Salin</button></div>
+          <div class="credential-row"><div><small>PASSWORD</small><strong id="demoPassword">Demo123</strong></div><button type="button" class="copy-btn" data-copy="Demo123">Salin</button></div>
+          <a id="launchDemo" class="btn btn-demo" href="#">Buka Aplikasi Demo <span>↗</span></a>
+          <p id="copyNotice" class="copy-notice" aria-live="polite"></p>
+          <div class="demo-note"><b>Catatan akses</b><br>Akun ini ditujukan untuk demonstrasi dan digunakan bersama. Kredensial ditampilkan secara publik di halaman ini. Jangan gunakan akun demo untuk menyimpan data pribadi atau informasi siswa.</div>
+        </div>
+        <div class="demo-guide">
+          <h3>Langkah menggunakan akun Demo</h3>
+          <ol class="demo-steps">
+            <li><b>Buka aplikasi</b><span>Tekan tombol Buka Aplikasi Demo, lalu masuk menggunakan username dan password di samping.</span></li>
+            <li><b>Pilih menu yang ingin dipelajari</b><span>Jelajahi Dashboard, Kegiatan Inti Tahfiz, Monitoring, Rapor, Portal Orang Tua, dan menu lain yang tersedia.</span></li>
+            <li><b>Ketuk tombol atau fitur</b><span>Setiap tombol pada mode Demo menawarkan dua pilihan tindakan.</span></li>
+          </ol>
+          <div class="choice-cards">
+            <article><span class="choice-number">01</span><h4>Masuk akses ke tombol itu</h4><p>Membuka pratinjau atau simulasi fungsi agar calon mitra dapat melihat gambaran penggunaan fitur.</p></article>
+            <article><span class="choice-number">02</span><h4>Lihat penjelasan fungsi</h4><p>Menampilkan tujuan, kegunaan, dan penjelasan singkat mengenai tombol atau menu tersebut.</p></article>
+          </div>
+          <div class="viewer-warning"><span>✓</span><p><b>Viewer Only — tidak memiliki wewenang perubahan.</b><br>Akun Demo tidak dapat menambah, mengubah, menghapus, memvalidasi, menerbitkan akses orang tua, atau mengelola data operasional. Pratinjau menggunakan data simulasi.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="roles-section">
+      <div class="section-heading">
+        <span class="eyebrow dark">PENGELOLAAN HAK AKSES</span>
+        <h2>Menu mengikuti tanggung jawab pengguna.</h2>
+        <p>Hak akses TAHFIZKU dirancang agar setiap pengguna menjalankan tugas sesuai peran dan cakupan penugasannya.</p>
+      </div>
+      <div class="role-grid">
+        <article><b>Super Admin</b><span>Pengelolaan dan konfigurasi sistem secara menyeluruh.</span></article>
+        <article><b>Admin / Koordinator</b><span>Pemantauan program sesuai divisi atau wilayah tanggung jawab.</span></article>
+        <article><b>Kepala Sekolah</b><span>Pemantauan perkembangan dan kelengkapan program lintas kelas.</span></article>
+        <article><b>Pembina</b><span>Pembinaan, pencatatan, validasi, dan pengelolaan siswa binaan sesuai kewenangan.</span></article>
+        <article><b>Pendamping</b><span>Pencatatan kegiatan untuk siswa yang menjadi bagian pembinaannya.</span></article>
+        <article><b>Orang Tua</b><span>Melihat laporan putra/putri melalui akses portal individual.</span></article>
+      </div>
+    </section>
+
+    <section class="download-strip" id="unduh">
+      <div><span class="eyebrow">APLIKASI ANDROID</span><h2>Gunakan TAHFIZKU melalui perangkat Android.</h2><p>APK: versi 1.0 · Paket <code>id.addurrah.tahfizku</code> · Minimum Android 7.0 (API 24) · Ukuran sekitar 16 MB.</p><p class="apk-note">Pembaruan menu dan fitur sistem web mengikuti deployment Web App. APK Android berfungsi sebagai pembungkus aplikasi WebView.</p></div>
+      <a id="downloadApk" class="btn btn-gold" href="TAHFIZKU-SMPIT-AD-DURRAH.apk" download>↓ Unduh APK <span>16 MB</span></a>
+    </section>
+
+    <section class="faq-section">
+      <div class="section-heading"><span class="eyebrow dark">INFORMASI TAMBAHAN</span><h2>Pertanyaan yang sering diajukan.</h2></div>
+      <div class="faq-list">
+        <details><summary>Apakah akun Demo dapat mengubah data?</summary><p>Tidak. Akun Demo merupakan Viewer Only. Tombol hanya membuka pratinjau/simulasi atau penjelasan fungsi, bukan transaksi terhadap data operasional.</p></details>
+        <details><summary>Apakah akun Demo menggunakan data siswa sebenarnya?</summary><p>Mode demonstrasi dirancang menggunakan data simulasi. Pengunjung tidak boleh memasukkan informasi pribadi atau data siswa ke akun bersama tersebut.</p></details>
+        <details><summary>Apakah PIN orang tua ditampilkan pada PDF?</summary><p>Tidak. PDF daftar Portal Orang Tua hanya memuat nama siswa, kelas, link portal, dan QR. PIN dibagikan terpisah dan tidak dicetak pada PDF.</p></details>
+        <details><summary>Apakah aplikasi hanya dapat digunakan melalui Android?</summary><p>Tidak. TAHFIZKU dapat dibuka melalui Web App pada browser yang mendukung. APK Android menyediakan akses melalui aplikasi WebView.</p></details>
+        <details><summary>Apakah semua pengguna memiliki menu yang sama?</summary><p>Tidak. Menu dan tindakan mengikuti role, divisi, kelas, serta pembagian siswa binaan yang ditetapkan pengelola.</p></details>
+      </div>
     </section>
   </main>
 
   <footer>
     <div class="footer-brand"><img src="app-icon.png" alt=""><b>TAHFIZKU</b></div>
-    <p><b>SMP ISLAM TERPADU AD DURRAH</b><br>Kuat Iman, Ilmu, Berakhlakul Karimah</p>
+    <p><b>SMP ISLAM TERPADU AD DURRAH</b><br>Kuat Iman, Ilmu, dan Berakhlakul Karimah</p>
     <p class="developer">Dikembangkan oleh <strong>Septian Syahputra, A.Md.Kom.</strong></p>
-    <p class="copyright">© TAHFIZKU · SMP IT AD DURRAH</p>
+    <p class="footer-links"><a id="repoLink" href="https://github.com/septianbinsaif/TAHFIZKU/" target="_blank" rel="noopener">Repositori GitHub</a><span>·</span><a href="#demo">Panduan Akun Demo</a></p>
+    <p class="copyright">© 2026 TAHFIZKU · SMP IT AD DURRAH</p>
   </footer>
 
   <script>
     (function(){
+      'use strict';
       const cfg=window.TAHFIZKU_SITE_CONFIG||{};
+      const appUrl=String(cfg.WEB_APP_URL||'').trim();
+      const validAppUrl=/^https:\/\/script\.google\.com\/.*\/exec(?:\?.*)?$/.test(appUrl);
       const open=document.getElementById('openWebsite');
+      const demo=document.getElementById('launchDemo');
       const notice=document.getElementById('websiteNotice');
-      const url=String(cfg.WEB_APP_URL||'').trim();
-      if(url && /^https:\/\/script\.google\.com\/.*\/exec(?:\?.*)?$/.test(url)){
-        open.href=url; open.target='_blank';
+      if(validAppUrl){
+        [open,demo].forEach(el=>{el.href=appUrl;el.target='_blank';el.rel='noopener noreferrer';});
       }else{
-        open.addEventListener('click',function(e){
-          e.preventDefault();
-          notice.hidden=false;
-        });
+        [open,demo].forEach(el=>el.addEventListener('click',e=>{e.preventDefault();notice.hidden=false;}));
       }
       const apk=document.getElementById('downloadApk');
       if(cfg.APK_URL)apk.href=cfg.APK_URL;
+      const repo=document.getElementById('repoLink');
+      if(cfg.REPOSITORY_URL)repo.href=cfg.REPOSITORY_URL;
+      document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
+        const value=btn.getAttribute('data-copy')||'';
+        const msg=document.getElementById('copyNotice');
+        try{
+          if(navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(value);
+          else { const input=document.createElement('textarea');input.value=value;input.style.position='fixed';input.style.opacity='0';document.body.appendChild(input);input.select();document.execCommand('copy');input.remove(); }
+          msg.textContent='Berhasil disalin.';
+          const old=btn.textContent;btn.textContent='Tersalin';setTimeout(()=>btn.textContent=old,1400);
+        }catch(e){msg.textContent='Tidak dapat menyalin otomatis. Silakan salin teks secara manual.';}
+      }));
     })();
   </script>
 </body>
