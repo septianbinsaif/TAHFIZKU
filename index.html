@@ -58,7 +58,7 @@
           <a id="openWebsite" class="btn btn-primary" href="#"><span class="btn-symbol">↗</span> Buka Aplikasi</a>
           <a class="btn btn-secondary" href="#demo"><span class="btn-symbol">◎</span> Coba Akun Demo</a>
         </div>
-        <p id="websiteNotice" class="notice" hidden>Alamat aplikasi belum tersedia. Periksa WEB_APP_URL pada config.js.</p>
+        <p id="websiteNotice" class="notice" hidden>Akses aplikasi demo belum tersedia. Periksa WEB_APP_URL pada config.js.</p>
         <p class="trust-line">SMP ISLAM TERPADU AD DURRAH <b>·</b> Dikembangkan oleh Septian Syahputra, A.Md.Kom.</p>
       </div>
       <div class="hero-art" aria-label="Identitas aplikasi TAHFIZKU">
@@ -220,14 +220,27 @@
       'use strict';
       const cfg=window.TAHFIZKU_SITE_CONFIG||{};
       const appUrl=String(cfg.WEB_APP_URL||'').trim();
+      const launchUrl=String(cfg.APP_LAUNCH_URL||'https://bit.ly/Aplikasi-Tahfiz-Addurrah').trim();
       const validAppUrl=/^https:\/\/script\.google\.com\/.*\/exec(?:\?.*)?$/.test(appUrl);
+      const validLaunchUrl=/^https:\/\/bit\.ly\/[A-Za-z0-9_-]+\/?$/.test(launchUrl);
       const open=document.getElementById('openWebsite');
       const demo=document.getElementById('launchDemo');
       const notice=document.getElementById('websiteNotice');
-      if(validAppUrl){
-        [open,demo].forEach(el=>{el.href=appUrl;el.target='_blank';el.rel='noopener noreferrer';});
-      }else{
-        [open,demo].forEach(el=>el.addEventListener('click',e=>{e.preventDefault();notice.hidden=false;}));
+      if(open && validLaunchUrl){
+        open.href=launchUrl;
+        open.target='_blank';
+        open.rel='noopener noreferrer';
+      }else if(open){
+        open.href='https://bit.ly/Aplikasi-Tahfiz-Addurrah';
+        open.target='_blank';
+        open.rel='noopener noreferrer';
+      }
+      if(demo && validAppUrl){
+        demo.href=appUrl;
+        demo.target='_blank';
+        demo.rel='noopener noreferrer';
+      }else if(demo){
+        demo.addEventListener('click',e=>{e.preventDefault();notice.hidden=false;});
       }
       const apk=document.getElementById('downloadApk');
       if(cfg.APK_URL)apk.href=cfg.APK_URL;
